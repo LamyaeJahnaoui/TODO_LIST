@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Todo List</title>
+        <style>
+
+            .class1{
+                color:rgb(97, 4, 97);
+                font-size:20px;
+                background-color: rgb(241, 222, 241);
+            }
+            .class2{
+                color:orange;
+                font-size:15px;
+            }
+            li {
+               background-color: rgb(232, 192, 252);
+               color:rgb(6, 48, 85);
+               padding: 8px 10px;
+               margin-bottom: 8px;
+               border-radius: 6px;
+               justify-content: space-between;
+               align-items: center;
+               box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+            }
+    
+            .done{
+                text-decoration: line-through;
+                color: grey;
+            }
+            li button:hover{
+                background-color: rgba(144, 209, 240, 0.568);
+            }
+            .delete-btn:hover {
+                background-color: rgb(248, 154, 154);
+            }
+            .todo-container {
+               background: white;
+               width: 350px;
+               margin: 80px auto;
+               padding: 20px 25px;
+               border-radius: 12px;
+               box-shadow: 0 10px 25px rgba(54, 4, 136, 0.15);
+               text-align:center;
+            }
+        </style>
+    </head>
+    <body class="class1">
+        <div class="todo-container">
+        <h1 style="color:plum;">TODO List</h1><br><br>
+        <input type="text" id="task" name="Task" placeholder="add Task">
+        <button id="butt" >Add Task</button><br><br>
+        Listes de taches:
+        <ul id="taskList"></ul>
+        </div>  
+        <script src="TODO_List.js"></script>
+    </body>
+</html>
